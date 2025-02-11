@@ -78,10 +78,9 @@ Students rely on up-to-date information when choosing a course. They need to tru
 - As a **Career Changer**, I want to view detailed course descriptions so that I can understand what the course covers before enrolling.
 - As a **Career Changer**, I want to see the most recently updated courses so that I know I am looking at the latest opportunities.
 - As a **Career Changer**, I want to receive notifications when a bookmarked course changes so that I stay informed.
-Training Providers need an efficient way to post, update, and remove courses while ensuring that students get accurate and up-to-date information.
 
 ### **Training Provider (School Representative)**
-Training Providers need to manage their course offerings effectively, ensuring that information is current and engaging.
+Training Providers need an efficient way to post, update, and remove courses while ensuring that students get accurate and up-to-date information.
 
 - As a **Training Provider**, I want to post a new course with details like name, description, price, duration, and location so that students can find and enroll in it.
 - As a **Training Provider**, I want to edit course details if information changes so that students always see the most accurate data.
