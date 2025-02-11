@@ -4,18 +4,6 @@ picture
 
 # User Personas
 
-## User Persona 1
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-## User Persona 2
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-## User Persona 3
-
-# User Personas for Vocational NYC
-
 | **Persona**          | **Description** | **Goals** | **Challenges** |
 |----------------------|----------------|-----------|---------------|
 | **Career Changer (Prospective Student)** | An adult living in NYC who wants to switch careers but lacks the necessary qualifications. | - Find relevant training courses.<br>- Access financial aid information.<br>- Register for courses.<br>- Read reviews and ratings from other students. | - Overwhelmed by scattered information.<br>- Confused about financial aid availability and course prerequisites.<br>- Needs a simple way to compare courses. |
