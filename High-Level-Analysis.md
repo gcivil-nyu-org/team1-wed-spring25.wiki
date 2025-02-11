@@ -17,6 +17,7 @@ picture
 # Epics
 
 ## 1. Account Registration & Management
+
 Creating and managing user accounts is crucial for both students and training providers. Users need a secure way to sign up, log in, and recover their accounts, while administrators must ensure the platform remains safe and accessible.
 
 ### **Career Changer (Prospective Student)**
@@ -44,6 +45,7 @@ Administrators oversee the platform's security and content quality. They need co
 - As a **Platform Administrator**, I want to manage user permissions so that I can control access to specific features for different roles.
 
 ## 2. Course Discovery & Filtering
+
 Users need an efficient way to find vocational training that suits their needs. The platform should offer robust search and filtering options, helping students narrow down their choices based on financial aid, location, and reviews.
 
 ### **Career Changer (Prospective Student)**
@@ -69,6 +71,7 @@ Administrators ensure that the course search system remains effective and that m
 - As a **Platform Administrator**, I want to adjust the search algorithm if necessary so that the most relevant courses appear first.
 
 ## 3. Course Listings & Management
+
 Training Providers need an efficient way to post, update, and remove courses while ensuring that students get accurate and up-to-date information.
 
 ### **Training Provider (School Representative)**
@@ -94,6 +97,7 @@ Administrators oversee course listings to ensure credibility and accuracy.
 - As a **Platform Administrator**, I want to ensure that Training Providers follow guidelines when posting courses so that listings remain consistent.
 
 ## 4. Course Reviews & Ratings
+
 Students should be able to leave feedback on courses they have taken, helping future students make informed decisions.
 
 ### **Career Changer (Prospective Student)**
@@ -116,6 +120,7 @@ Administrators need to moderate reviews to prevent spam and misinformation.
 - As a **Platform Administrator**, I want to prevent fake reviews so that course ratings remain authentic.
 
 ## 5. Messaging & Communication
+
 Effective communication between students and training providers is essential for clarifying course details, answering questions, and improving engagement. The platform should support direct messaging and a community forum for discussions.
 
 ### **Career Changer (Prospective Student)**
@@ -141,6 +146,7 @@ Administrators must ensure that the messaging system remains safe, preventing sp
 - As a **Platform Administrator**, I want to monitor community forum discussions so that I can ensure conversations remain respectful and helpful.
 
 ## 6. Platform Moderation & User Management
+
 To maintain a high-quality and trustworthy platform, administrators must have tools to moderate content, manage users, and enforce platform policies.
 
 ### **Career Changer (Prospective Student)**
