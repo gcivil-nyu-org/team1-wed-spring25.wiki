@@ -72,6 +72,12 @@ Administrators ensure that the course search system remains effective and that m
 
 ## 3. Course Listings & Management
 
+### **Career Changer (Prospective Student)**
+Students rely on up-to-date information when choosing a course. They need to trust that the listings they see reflect actual course availability.
+
+- As a **Career Changer**, I want to view detailed course descriptions so that I can understand what the course covers before enrolling.
+- As a **Career Changer**, I want to see the most recently updated courses so that I know I am looking at the latest opportunities.
+- As a **Career Changer**, I want to receive notifications when a bookmarked course changes so that I stay informed.
 Training Providers need an efficient way to post, update, and remove courses while ensuring that students get accurate and up-to-date information.
 
 ### **Training Provider (School Representative)**
@@ -82,13 +88,6 @@ Training Providers need to manage their course offerings effectively, ensuring t
 - As a **Training Provider**, I want to remove outdated or canceled courses so that my offerings remain relevant.
 - As a **Training Provider**, I want to manage course availability (e.g., hide a course when full) so that students only see open opportunities.
 
-### **Career Changer (Prospective Student)**
-Students rely on up-to-date information when choosing a course. They need to trust that the listings they see reflect actual course availability.
-
-- As a **Career Changer**, I want to view detailed course descriptions so that I can understand what the course covers before enrolling.
-- As a **Career Changer**, I want to see the most recently updated courses so that I know I am looking at the latest opportunities.
-- As a **Career Changer**, I want to receive notifications when a bookmarked course changes so that I stay informed.
-
 ### **Platform Administrator (Site Manager)**
 Administrators oversee course listings to ensure credibility and accuracy.
 
@@ -98,10 +97,10 @@ Administrators oversee course listings to ensure credibility and accuracy.
 
 ## 4. Course Reviews & Ratings
 
-Students should be able to leave feedback on courses they have taken, helping future students make informed decisions.
+Reviews and ratings provide essential insights into course quality and usefulness.
 
 ### **Career Changer (Prospective Student)**
-Reviews and ratings provide essential insights into course quality and usefulness.
+Students should be able to leave feedback on courses they have taken, helping future students make informed decisions.
 
 - As a **Career Changer**, I want to leave a review after completing a course so that I can share my experience with others.
 - As a **Career Changer**, I want to rate a course based on quality, affordability, and usefulness so that future students can evaluate their options.
