@@ -1,6 +1,6 @@
 # High-Level Context Diagram
 
-picture
+![High-Level Context Diagram](https://github.com/gcivil-nyu-org/team1-wed-spring25/blob/main/images/High-Level%20Context%20Diagram.png)
 
 ---
 
