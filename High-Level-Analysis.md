@@ -44,7 +44,7 @@ Administrators oversee the platform's security and content quality. They need co
 - As a **Platform Administrator**, I want to reset user passwords upon request so that I can assist users who have trouble accessing their accounts.
 - As a **Platform Administrator**, I want to manage user permissions so that I can control access to specific features for different roles.
 
-## 2. Course Discovery & Filtering
+## 2. Discover Courses
 
 Users need an efficient way to find vocational training that suits their needs. The platform should offer robust search and filtering options, helping students narrow down their choices based on financial aid, location, and reviews.
 
@@ -70,7 +70,7 @@ Administrators ensure that the course search system remains effective and that m
 - As a **Platform Administrator**, I want to remove outdated or fraudulent courses so that the platform remains trustworthy.
 - As a **Platform Administrator**, I want to adjust the search algorithm if necessary so that the most relevant courses appear first.
 
-## 3. Course Listings & Management
+## 3. Manage Courses
 
 ### **Career Changer (Prospective Student)**
 Students rely on up-to-date information when choosing a course. They need to trust that the listings they see reflect actual course availability.
@@ -94,7 +94,7 @@ Administrators oversee course listings to ensure credibility and accuracy.
 - As a **Platform Administrator**, I want to investigate and remove courses flagged as misleading so that students are not misled.
 - As a **Platform Administrator**, I want to ensure that Training Providers follow guidelines when posting courses so that listings remain consistent.
 
-## 4. Course Reviews & Ratings
+## 4. Review & Rate Courses
 
 Reviews and ratings provide essential insights into course quality and usefulness.
 
@@ -143,7 +143,7 @@ Administrators must ensure that the messaging system remains safe, preventing sp
 - As a **Platform Administrator**, I want to allow users to report inappropriate messages so that I can take action against violations.
 - As a **Platform Administrator**, I want to monitor community forum discussions so that I can ensure conversations remain respectful and helpful.
 
-## 6. Platform Moderation & User Management
+## 6. Moderate Platform & Manage Users
 
 To maintain a high-quality and trustworthy platform, administrators must have tools to moderate content, manage users, and enforce platform policies.
 
