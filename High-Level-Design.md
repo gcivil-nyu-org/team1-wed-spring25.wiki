@@ -12,7 +12,7 @@
 
 ## 4. Review & Rate Courses
 
-![Review & Rate Courses](LINK)
+![Review & Rate Courses](https://github.com/gcivil-nyu-org/team1-wed-spring25/blob/main/images/High%20Level%20Design/Review%20%26%20Rate%20Courses.png)
 
 ## 5. Messaging & Communication
 
