@@ -4,7 +4,9 @@
 
 ## 2. Discover Courses
 
-![Discover Courses](https://github.com/gcivil-nyu-org/team1-wed-spring25/blob/main/images/High%20Level%20Design/Discover%20Courses.png)
+Polishing in Progress 📃
+
+![Discover Courses](Polishing)
 
 ## 3. Manage Courses
 
