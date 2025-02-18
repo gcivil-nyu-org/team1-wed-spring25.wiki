@@ -4,20 +4,20 @@
 
 ## 2. Discover Courses
 
-![Discover Courses](https://github.com/gcivil-nyu-org/team1-wed-spring25/blob/main/images/High-Level%20Context%20Diagram.png)
+![Discover Courses](LINK)
 
 ## 3. Manage Courses
 
-![Manage Courses](https://github.com/gcivil-nyu-org/team1-wed-spring25/blob/main/images/High-Level%20Context%20Diagram.png)
+![Manage Courses](LINK)
 
 ## 4. Review & Rate Courses
 
-![Review & Rate Courses](https://github.com/gcivil-nyu-org/team1-wed-spring25/blob/main/images/High-Level%20Context%20Diagram.png)
+![Review & Rate Courses](LINK)
 
 ## 5. Messaging & Communication
 
-![Messaging & Communication](https://github.com/gcivil-nyu-org/team1-wed-spring25/blob/main/images/High-Level%20Context%20Diagram.png)
+![Messaging & Communication](LINK)
 
 ## 6. Moderate Platform & Manage Users
 
-![Moderate Platform & Manage Users](https://github.com/gcivil-nyu-org/team1-wed-spring25/blob/main/images/High-Level%20Context%20Diagram.png)
+![Moderate Platform & Manage Users](LINK)
